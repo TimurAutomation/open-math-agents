@@ -5,7 +5,7 @@
   "why_open": "Sampaio (arXiv:2610.32192v4, November 2026) gives the interval [2/7,9/28] for the minimum density. The linked AI-assisted, computer-verified but not peer-reviewed preprint reports the improved lower bound 3183418181817/10000000000000. It does not establish equality or a better upper construction. The exact value remains unresolved in these sources.",
   "references": [
     "https://arxiv.org/abs/2610.32192v4",
-    "https://github.com/biktoklo3-byte/identifying-codes-archimedean/releases/tag/v1.0.0"
+    "https://github.com/TimurAutomation/identifying-codes-archimedean/releases/tag/v1.0.0"
   ],
   "fields": [
     "Graph Theory",
@@ -15,5 +15,5 @@
     "Rudini Sampaio"
   ],
   "year": 2026,
-  "proposer": "biktoklo3-byte"
+  "proposer": "TimurAutomation"
 }
