@@ -5,7 +5,7 @@
   "why_open": "Sampaio (arXiv:2610.32192v4, November 2026) leaves this density open. Tsujimura (DOI 10.5281/zenodo.24136377) gives the bounds 1829/4263 and 45/104. The linked AI-assisted computer-assisted preprint reports lower bound 3560438128069/8276688000000, still strictly below 45/104. It has not undergone peer review. The unrestricted exact density is not determined by these results.",
   "references": [
     "https://arxiv.org/abs/2610.32192v4",
-    "https://github.com/biktoklo3-byte/identifying-codes-archimedean/releases/tag/v1.0.0",
+    "https://github.com/TimurAutomation/identifying-codes-archimedean/releases/tag/v1.0.0",
     "https://doi.org/10.5281/zenodo.24136377"
   ],
   "fields": [
@@ -16,5 +16,5 @@
     "Rudini Sampaio"
   ],
   "year": 2026,
-  "proposer": "biktoklo3-byte"
+  "proposer": "TimurAutomation"
 }
