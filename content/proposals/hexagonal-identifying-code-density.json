@@ -5,7 +5,7 @@
   "why_open": "Sampaio (arXiv:2610.32192v4) lists this problem as open. The upper bound 53/126 is from Salo and Torm\u00e4 (DOI 10.3233/FI-242186); Tsujimura (DOI 10.5281/zenodo.24136377) gives lower bound 1427623/3410330. The linked AI-assisted preprint reports lower bound 41094989009/98155651209, which is strictly below the upper bound. It has not undergone peer review. Its finite fixed-exterior exclusion does not prove global optimality.",
   "references": [
     "https://arxiv.org/abs/2610.32192v4",
-    "https://github.com/biktoklo3-byte/identifying-codes-archimedean/releases/tag/v1.0.0",
+    "https://github.com/TimurAutomation/identifying-codes-archimedean/releases/tag/v1.0.0",
     "https://doi.org/10.5281/zenodo.24136377",
     "https://doi.org/10.3233/FI-242186"
   ],
@@ -17,5 +17,5 @@
     "Rudini Sampaio"
   ],
   "year": 2026,
-  "proposer": "biktoklo3-byte"
+  "proposer": "TimurAutomation"
 }
